@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="Recreate the Magi-2 McLaren night-drive reel with the full shot-by-shot prompt.">
+  <meta name="description" content="How I use MAGI-2 on AISTLabs to make cinematic AI video, with the full shot-by-shot prompt for my McLaren night-drive reel.">
   <title>Magi-2 Night Drive — Adi</title>
   <style>@font-face {
   font-family: "Geist";
@@ -215,19 +215,12 @@ button { font: inherit; }
 .copy-button:disabled { cursor: wait; }
 .copy-button:focus-visible { outline-offset: 2px; }
 
-.examples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; max-width: 760px; }
-figure { margin: 0; min-width: 0; }
-figure img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border: 1px solid var(--line); border-radius: 12px; }
-figcaption { margin-top: 0.65rem; }
-.example-note { margin-top: 1rem; }
 footer { padding-block: 1.5rem; border-top: 1px solid var(--line); }
 footer p { margin: 0; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 @media (max-width: 600px) {
   .hero { padding-block: 3.5rem 2.5rem; }
   h2 { font-size: 1.8rem; }
-  .examples { gap: 0.75rem; }
-  figcaption { font-size: 0.65rem; letter-spacing: 0.02em; }
 }
 @media (forced-colors: active) {
   h1 > span, h1 em, h2 { background: none; color: CanvasText; }
@@ -237,14 +230,16 @@ footer p { margin: 0; }
 <body>
 <main>
   <header class="hero">
-    <h1><span>Magi-2</span><span><em>Night drive.</em></span></h1>
-    <p class="lead">Make a 15-second automotive reel with two reference images, timed hard cuts and a side-profile match cut from the gas station to the highway.</p>
+    <h1><span>MAGI-2</span><span><em>Night drive.</em></span></h1>
+    <p class="lead">I made this McLaren night drive with MAGI-2 on AISTLabs. It’s an open-weight video model that generates 1080p at one-eighth the cost of Seedance 2.5, so I can try more versions of a shot before settling on the edit.</p>
+    <p>Early access is only on AISTLabs. <a href="https://aistlabs.ai?ref=AISTP-2W24M5">Try MAGI-2 on AISTLabs with my referral link for 10% off.</a></p>
+    <p class="note">I earn a commission if you purchase through my link.</p>
     <p class="byline label">By Adi · AI video guide</p>
   </header>
   <section aria-labelledby="steps-title">
-    <h2 id="steps-title">Make the reel</h2>
+    <h2 id="steps-title">How I use MAGI-2 on AISTLabs</h2>
     <ol>
-      <li>Open Magi-2 on <a href="https://aistlabs.ai/video">AISTLabs.ai</a>. Add a car reference first and a driver portrait second. Use images you have permission to use.</li>
+      <li>In AISTLabs, open Video and select MAGI-2. For this reel I uploaded the car reference first and the driver portrait second, so each image matched its reference number in the prompt.</li>
       <li>Paste the full prompt below. Keep the 12 shot boundaries and adjust the vehicle and wardrobe descriptions to match your references.</li>
       <li>Check the cut at 6.20 seconds. The door closes on the last forecourt frame. On the first highway frame, match the car’s size and wheel positions on screen, then track parallel at a constant distance. If needed, split and align the two shots in your editor.</li>
       <li>For the vertical layout, place the wide clip in a 9:16 timeline, add both references beneath it, and scroll the prompt upward. Snap the side-profile cut to the hit in your soundtrack.</li>
@@ -317,15 +312,6 @@ GLOBAL CONSTRAINTS
 • Keep the forecourt camera work controlled and the highway shake subtle, driven by road vibration.</pre>
     </div>
     <span class="sr-only" role="status" aria-live="polite" id="copy-status"></span>
-  </section>
-  <section aria-labelledby="example-title">
-    <h2 id="example-title">Highway match cut</h2>
-    <div class="examples" style="grid-template-columns:minmax(0, 1fr)">
-      <figure>
-        <img src="night-drive.jpg" width="1280" height="720" loading="lazy" alt="Blue McLaren in side profile on a dark highway">
-        <figcaption class="label">Side-tracking shot</figcaption>
-      </figure>
-    </div>
   </section>
   <footer><p class="label">Adi · AI resources</p></footer>
 </main>
